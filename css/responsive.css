@@ -152,6 +152,10 @@ section.cover::before{display: none;}
     display: none;
 }
 
+.cs-shot img {
+    border-radius: 15px;
+}
+
 
 }
 

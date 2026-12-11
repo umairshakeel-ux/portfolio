@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One-Tap VPN Experience for iOS — Case Study | Umair Shakeel</title>
+  <meta name="description" content="Case study: SaviourVPN iOS app UI/UX — one-tap connection, clear protection states and simple location choice — by Umair Shakeel.">
+
+  <!-- Bootstrap 5 (latest) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Poppins SemiBold Italic (used only for the big section numerals) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,600&amp;display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Site styles (Satoshi is loaded from /fonts inside this file) -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+  <link href="css/case-study-7.css" rel="stylesheet">
+</head>
+<body class="case-study case-study-7">
+
+  <header class="site-header">
+    <div class="container-fluid container-wide">
+      <div class="d-flex align-items-center justify-content-between">
+        <a href="./" class="brand text-decoration-none" aria-label="Umair Shakeel — home">
+          <span class="brand-name"><span>UMAIR</span><span>SHAKEEL</span></span>
+          <img class="brand-mark" src="assets/images/logo-mark.png" alt="">
+        </a>
+        <nav class="d-flex align-items-center gap-2 gap-lg-3" aria-label="Contact">
+          <a class="pill-btn" href="https://www.upwork.com/freelancers/~0154982cd8497344bf" target="_blank" rel="noopener" data-link="upwork">
+            <img src="assets/images/upicon.png" alt="">
+            <span class="d-none d-sm-inline">Say Hi on Upwork</span>
+          </a>
+          <!-- <a class="pill-btn" href="#" target="_blank" rel="noopener" data-link="book-a-call">
+            <img src="assets/images/myicon.png" alt="">
+            <span>Book a Call</span>
+          </a> -->
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+
+    <!-- CASE STUDY HERO -->
+    <section class="cs-hero-section">
+      <div class="container-fluid container-wide">
+        <div class="cs-hero">
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-lg-6">
+              <h1 class="cs-hero-title cs-hero-title-tight">Design a One-Tap VPN Experience for iOS</h1>
+              <div class="cs-hero-text">
+                <p>SaviourVPN is a VPN app that helps people protect their connection and browse securely with a single tap. I designed the core experience: the home screen in its disconnected, connecting and connected states, and a locations screen for choosing a server.</p>
+                <p>The goal was simple: make a technical product feel effortless. A user should understand within one second whether they are protected, and be able to change that with one tap.</p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <img class="cs-hero-img" src="assets/images/saviour-hero.png" alt="SaviourVPN app screens on several iPhones" width="893" height="532">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section class="cs-block">
+      <div class="container-fluid container-wide cs-wrap">
+        <div class="row align-items-center g-4 g-xl-5">
+          <div class="col-12 col-lg-6">
+            <figure class="cs-panel cs-panel-orange">
+              <img class="cs-phone" style="left:52.1%" src="assets/images/saviour-phone-35.png" alt="SaviourVPN app screen" loading="lazy">
+              <img class="cs-phone" style="left:18.7%" src="assets/images/saviour-phone-33.png" alt="SaviourVPN app screen" loading="lazy">
+            </figure>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="cs-side">
+              <h2 class="cs-h3">The Problem</h2>
+              <div class="cs-copy">
+                <p>Most people don't understand how a VPN works, and they don't want to. Many VPN apps overwhelm users with technical settings, long server lists and unclear status messages. Users end up unsure whether they are actually protected.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN GOALS -->
+    <section class="cs-block">
+      <div class="container-fluid container-wide cs-wrap">
+        <div class="row align-items-center g-4 g-xl-5">
+          <div class="col-12 col-lg-6">
+            <h2 class="cs-h3">Design Goals</h2>
+            <div class="cs-copy">
+              <ol>
+                <li><strong>Make the connection status obvious</strong> at a glance</li>
+                <li><strong>Reduce steps to connect</strong> to a single tap</li>
+                <li><strong>Build trust</strong> through clear feedback while the VPN connects</li>
+                <li><strong>Keep location choice simple</strong>, even with many countries</li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <figure class="cs-panel cs-panel-blue">
+              <img class="cs-phone" style="left:13.7%" src="assets/images/saviour-phone-36.png" alt="SaviourVPN app screen" loading="lazy">
+              <img class="cs-phone" style="left:52.1%" src="assets/images/saviour-phone-34.png" alt="SaviourVPN app screen" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN DECISIONS -->
+    <section class="cs-block">
+      <div class="container-fluid container-wide cs-wrap">
+        <h2 class="cs-h3">Design Decisions</h2>
+        <div class="cs-copy">
+          <h3 class="cs-label">1. Unprotected state: show the risk clearly</h3>
+          <p>The home screen is built around one large circular shield button, the single most important action. Above it, the headline says <strong>"Unprotected! Connect To Stay Protected"</strong>, and a red pill with a skull icon shows the user's <strong>exposed IP address</strong>. Showing the real IP makes the risk concrete, which gives people a reason to connect.</p>
+          <p>The shield icon is greyed out here, so the disconnected state looks visually "inactive" compared to the protected state.</p>
+
+          <h3 class="cs-label">2. Connecting state: give feedback and a way out</h3>
+          <p>While connecting, an animated progress ring with the brand bolt shows that something is happening. The label <strong>"Connecting To Fastest VPN Server"</strong> tells users the app is choosing the best server automatically, so they don't have to. The IP is masked with asterisks to show it is being hidden.</p>
+          <p>A large red <strong>Cancel Connection</strong> button keeps users in control if the connection takes too long.</p>
+
+          <h3 class="cs-label">3. Connected state: confirm protection and show value</h3>
+          <p>Once connected, the screen turns positive: <strong>"You're Now Protected! Enjoy Internet Freedom Securely"</strong>, a green pill with a check mark and the new VPN IP, and the shield button gets a strong blue ring.</p>
+          <p>I added a live <strong>session timer</strong> and <strong>download and upload speeds</strong> with small sparkline graphs. These give users proof the VPN is working and show how it is performing, without adding complexity. The selected country sits in a card above a single <strong>Tap to Disconnect</strong> button.</p>
+
+          <h3 class="cs-label">4. Locations: organized for fast choice</h3>
+          <p>The locations screen groups countries into <strong>Recent</strong>, <strong>Favorites</strong> and the full list, so users can reach their usual servers quickly. A heart icon lets users favorite a country, and the top bar offers <strong>filter, sort and search</strong> for longer lists. Each row uses a flag and a clear country name with a large tap target.</p>
+        </div>
+
+        <h2 class="cs-h3 cs-visual">Visual Design</h2>
+        <div class="cs-copy">
+          <ul>
+            <li><strong>Color:</strong> Orange as the action and brand color, deep blue for navigation and the protected state, green for success and red for warnings and risk.</li>
+            <li><strong>Logo:</strong> A shield with a lightning bolt that communicates both security and speed.</li>
+            <li><strong>Layout:</strong> A soft, warm background with white cards, large rounded buttons and generous spacing so the main action always stands out.</li>
+            <li><strong>Navigation:</strong> A simple 4-tab bottom bar (Home, Locations, Support, Menu) within easy thumb reach.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BENEFITS OF HIRING ME
+         ========================================================= -->
+    <section class="benefits">
+      <div class="container-fluid container-wide benefits-wrap">
+        <h2 class="benefits-title">Benefits of Hiring Me</h2>
+        <div class="row g-3 g-xl-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card">
+              <div class="benefit-copy">
+                <h3><span>Idea to Figma,</span><br><span class="text-orange">in days</span> not weeks.</h3>
+                <p>Quick turnarounds without compromising quality.</p>
+              </div>
+              <img class="benefit-img benefit-img-a" src="assets/images/benefit-bolt.jpg" alt="">
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card">
+              <div class="benefit-copy">
+                <h3><span class="text-orange">One designer.</span> The<br>whole product journey.</h3>
+                <p>UX strategy, wireframes, UI, prototypes, design systems and developer-ready files, all in one place.</p>
+              </div>
+              <img class="benefit-img benefit-img-b" src="assets/images/benefit-portrait.png" alt="">
+              <!-- <img class="benefit-overlay" src="assets/images/benefit-portrait-overlay.jpg" alt=""> -->
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="benefit-card">
+              <div class="benefit-copy">
+                <h3>Clear <span class="text-orange">communication.</span><br>No guesswork.</h3>
+                <p>Regular updates and quick replies, so you always know where your project stands.</p>
+              </div>
+              <img class="benefit-img benefit-img-a" src="assets/images/benefit-envelope.jpg" alt="">
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CLIENT REVIEWS
+         ========================================================= -->
+    <section class="reviews-section">
+      <div class="container-fluid container-wide">
+        <div class="reviews">
+          <img class="reviews-bg" src="assets/images/reviews-bg.png" alt="">
+          <div class="reviews-shade"></div>
+
+          <div class="reviews-inner">
+            <div class="row review-grid">
+              <div class="col-12 col-lg-4">
+                <h2 class="reviews-title">Client<br>Reviews</h2>
+              </div>
+              <div class="col-12 col-lg-5">
+                <figure class="review">
+                  <blockquote>“Absolutely outstanding! Umair delivered exceptional quality work in record time, far exceeding my expectations. His creativity, attention to detail, and ability to capture my vision were remarkable. Communication was smooth and professional throughout the process. I couldn't be happier with the final result—highly recommend Umair's services!”</blockquote>
+                  <figcaption class="review-foot"><img class="up" src="assets/images/upwork-reviews.svg" alt="Upwork"><span class="stars" role="img" aria-label="5 out of 5 stars"></span></figcaption>
+                </figure>
+              </div>
+              <div class="col-12 col-lg-3">
+                <figure class="review">
+                  <blockquote>“Umair was very cooperative and talented. He's the man for your job.”</blockquote>
+                  <figcaption class="review-foot"><img class="up" src="assets/images/upwork-reviews.svg" alt="Upwork"><span class="stars" role="img" aria-label="5 out of 5 stars"></span></figcaption>
+                </figure>
+              </div>
+
+              <div class="col-12 col-lg-4">
+                <figure class="review">
+                  <blockquote>“Umair communicates very clearly on all the progress reports, but I think the most valuable thing in working with him is it's not just he will deliver the tasks that he needs to deliver, it's his understanding of the outcome”</blockquote>
+                  <figcaption class="review-foot"><img class="up" src="assets/images/upwork-reviews.svg" alt="Upwork"><span class="stars" role="img" aria-label="5 out of 5 stars"></span></figcaption>
+                </figure>
+              </div>
+              <div class="col-12 col-lg-3">
+                <figure class="review">
+                  <blockquote>“Umair was very cooperative and talented. He's the man for your job.”</blockquote>
+                  <figcaption class="review-foot"><img class="up" src="assets/images/upwork-reviews.svg" alt="Upwork"><span class="stars" role="img" aria-label="5 out of 5 stars"></span></figcaption>
+                </figure>
+              </div>
+              <div class="col-12 col-lg-5">
+                <figure class="review">
+                  <blockquote>“Umair is an excellent UI/UX Designer and Figma expert. He delivered a high-quality, modern SaaS web app design with great attention to detail and a strong focus on user experience. Communication was smooth, he met every deadline, and even went beyond the original scope by providing additional screens and valuable UX improvements. The Figma file was clean, organized, and developer-friendly”</blockquote>
+                  <figcaption class="review-foot"><img class="up" src="assets/images/upwork-reviews.svg" alt="Upwork"><span class="stars" role="img" aria-label="5 out of 5 stars"></span></figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STATS & FACTS
+         ========================================================= -->
+    <section class="stats-section">
+      <div class="container-fluid container-wide">
+        <div class="stats">
+          <div class="row align-items-start">
+            <div class="col-12 col-lg-4">
+              <h2 class="stats-title">Stats &amp;<br>Facts</h2>
+            </div>
+            <div class="col-12 col-lg-8">
+              <p class="stats-lead">I create digital experiences that combine strategic thinking, visual precision, and seamless functionality to solve real business challenges. Every project is an opportunity to transform complex ideas into clear, engaging, and memorable experiences built with purpose®</p>
+            </div>
+          </div>
+          <div class="row stats-row">
+            <div class="col-12 col-md-4">
+              <div class="stat"><div class="stat-num">17+</div><h3>Years Experience</h3><p>In the visual &amp; UX design industry field.</p></div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="stat"><div class="stat-num">95+</div><h3>Projects Done</h3><p>Around worldwide in last five years.</p></div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="stat"><div class="stat-num">200+</div><h3>Satisfied Clients</h3><p>With a great experience and results.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FOOTER / CONTACT
+         ========================================================= -->
+    <footer class="contact" id="contact">
+      <div class="container-fluid container-wide">
+        <div class="row align-items-end gy-4">
+          <div class="col-12 col-lg-8">
+            <h2 class="contact-title text-orange">Stay connected®</h2>
+            <a class="contact-mail" href="mailto:syedumairshakeel@gmail.com">syedumairshakeel@gmail.com</a>
+            <p class="contact-note">Crafted with creativity and passion.<br>Let’s stay connected reach out anytime!</p>
+          </div>
+          <div class="col-12 col-md-8 col-lg-4">
+            <div class="contact-card">
+              <img class="contact-card-img" src="assets/images/footer-card.png" alt="">
+              <div class="contact-card-shade"></div>
+              <!-- <a class="pill-btn pill-btn-lg" href="#" target="_blank" rel="noopener" data-link="book-a-call">
+                <img src="assets/images/icon-arrow-circle-lg.png" alt="" width="52" height="52">
+                <span>Book a Call</span>
+              </a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
